@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+    
+    
+<body style="text-align: center;">
+    <h2>Bulb toggle</h2>
+    <img id="bulb" src="image2.jpeg" style="width: 350px;"><br>
+        <button onclick="bulbon()">on</button>
+
+        <button onclick="bulboff()">off</button>
+        <script>
+            function bulbon(){
+                document.getElementById("bulb").src="image2.jpeg"
+            }
+            function bulboff(){
+                document.getElementById("bulb").src="image.png"
+            }
+        
+        </script>
+    </img>
+</body>
+</html>

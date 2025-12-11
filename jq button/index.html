@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    
+    <h1>Using buttons as funtions</h1>
+    <p id="output"></p>
+    <button id="jsbutton">js button</button>
+    <button id="jqbutton">jquery button</button>
+    <script>
+        /*document.getElementById("jsbutton").onclick=function(){
+            document.getElementById("output").innerHTML="You clicked the button using js button";
+            
+        }
+        document.getElementById("jqbutton").onclick=function(){
+            document.getElementById("output").innerHTML="You clicked the button using jquery button";
+
+        }*/
+        $("#jsbutton").click(function(){
+            $("#output").html("you are using jquery concept");
+        })
+    </script>
+</body>
+</html>

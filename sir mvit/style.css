@@ -1,0 +1,13 @@
+.slide-text{
+    font-size: 48px;
+    animation: slide 5s infinite;
+    background-color: white;
+}
+@keyframes slide{
+    from{transform: translateX(-100px);}
+    to{transform: translateX(500px);}
+}
+body{
+    background-color: gray;
+    
+}

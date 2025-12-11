@@ -1,0 +1,55 @@
+body{
+    height: 100vh;
+    animation: animate 6s infinite alternate ease-in-out;
+    height: 100vh;body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    background-image: url("image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+@keyframes animate{
+    from{background-position: left;}
+    to{background-position: right;}
+}
+h2{
+    font-size: 2rem;
+    animation: slideUp 2s ease-in-out;
+    font-style: inherit;
+}
+.login-page{
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 15px blue;
+    width: 400px;
+    height: 70vh;
+    padding: 50px;
+}
+.login-page input{
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: bisque ;
+}
+.login-page hover{
+    background-color: honeydew ;
+    box-shadow: 0 15px 35px blue;
+}
+.login-page button{
+    background-color: burlywood;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    transition: 0.3s ease;
+
+}
+.login-page img{
+    border-radius: 300px;
+    width: 150px;
+    height: 150px;
+}
+
+

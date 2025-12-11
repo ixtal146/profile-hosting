@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>external css</title>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Love Calculator</h1>
+    <div class="container">
+    <input id="a" placeholder="Enter your name" ><br>
+    <input id="b" placeholder="Enter your partner's name "><br>
+    <button id="cal" onclick="cal()">Calculate</button>
+
+    <p id="output">Output</p>
+    </div>
+    <script>
+        function cal(){
+        let girl=document.getElementById("a").value.trim();
+        let boy=document.getElementById("b").value.trim();
+        if(girl ==="" || boy ===""){
+            document.getElementById("output").innerText="Please enter your partner's names "
+            return;
+        }
+        let percentage =Math.floor(Math.random() *100)+1;
+        document.getElementById("output").innerText="The love percentage is "+percentage;
+    }
+    </script>
+
+</body>
+</html>
